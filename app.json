@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Penyelamatan Hewan",
+    "slug": "pet-rescue",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "newArchEnabled": true,
+    "plugins": [
+      ["expo-camera", { "cameraPermission": "Izinkan aplikasi mengambil foto hewan" }],
+      ["expo-location", { "locationWhenInUsePermission": "Izinkan aplikasi mengambil lokasi penyelamatan" }]
+    ]
+  }
+}
